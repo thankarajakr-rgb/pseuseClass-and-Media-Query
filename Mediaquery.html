@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: orange;
+        color: white;
+      }
+      a {
+        text-decoration: none;
+        color: white;
+      }
+
+      ol {
+        display: flex;
+      }
+      ol li {
+        list-style-type: none;
+        margin-left: 20px;
+      }
+      .content {
+        display: flex;
+        height: 80vh;
+        width: 100%;
+         align-items: center;
+      }
+
+      img {
+        width: 50%;
+        border-radius: 50%;
+        height: 50%;
+       
+      }
+      .innerbox {
+        margin-left: 100px;
+        align-content: center;
+      }
+
+      @media (min-width:0px) and (max-width:376px) {
+
+       nav{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+       }
+      ol{
+        margin-right: 50px;
+        font-size: 18px;
+      }
+      li{
+        background-color: purple;
+        padding: 6px;
+        border-radius: 20%;
+      }
+      .content{
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+      }
+      img{
+        margin-right: 20px;
+      }
+      .innerbox{
+        margin-top: 20px;
+        margin-right: 80px;
+        width: 80%;
+        text-align: justify;
+
+      }
+      h1{
+        text-align: center;
+        margin-bottom: 20px;
+      }
+        
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <h1>Vaikha Veg Hotel</h1>
+
+      <ol>
+        <li><a href="home">Home</a></li>
+        <li><a href="about">About </a></li>
+        <li><a href="service">Service</a></li>
+        <li><a href="Contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <div class="content">
+      <img src="murugan7.jpeg" alt="" />
+
+      <div class="innerbox">
+        <h1>About Murugan</h1>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae
+          inventore perspiciatis ea nemo deserunt asperiores, nulla illum?
+          Beatae, sunt eum fugiat inventore dolorem fugit in quam odio non
+          incidunt distinctio! Lorem, ipsum dolor sit amet consectetur
+          adipisicing elit. Eaque aspernatur officiis, aperiam molestiae atque
+          ad. Tempora, hic, nulla sunt odio voluptatum qui consectetur
+          voluptatibus nihil fugiat minima totam quaerat harum!
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
